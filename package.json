@@ -1,0 +1,19 @@
+{
+  "name": "l910-framework",
+  "version": "1.0.0",
+  "description": "Minimalistic web framework for Node.js - Theater Posters Application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "framework",
+    "express",
+    "nodejs",
+    "web",
+    "http",
+    "router"
+  ],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "Матрица",
+    "director": "Вачовски",
+    "genre": "Фантастика",
+    "duration": 136,
+    "isPremiere": false,
+    "releaseDate": "1999-03-31",
+    "actors": [
+      "Киану Ривз",
+      "Лоуренс Фишборн",
+      "Кэрри-Энн Мосс"
+    ],
+    "cinemaId": 1,
+    "price": 350,
+    "available": true,
+    "rating": 8.7
+  },
+  {
+    "id": 2,
+    "title": "Властелин колец: Братство Кольца",
+    "director": "Питер Джексон",
+    "genre": "Фэнтези",
+    "duration": 178,
+    "isPremiere": false,
+    "releaseDate": "2001-12-19",
+    "actors": [
+      "Элайджа Вуд",
+      "Вигго Мортенсен",
+      "Шон Астин"
+    ],
+    "cinemaId": 1,
+    "price": 400,
+    "available": true,
+    "rating": 8.8
+  },
+  {
+    "id": 3,
+    "title": "Начало",
+    "director": "Кристофер Нолан",
+    "genre": "Фантастика",
+    "duration": 148,
+    "isPremiere": false,
+    "releaseDate": "2010-07-16",
+    "actors": [
+      "Леонардо ДиКаприо",
+      "Джозеф Гордон-Левитт",
+      "Эллен Пейдж"
+    ],
+    "cinemaId": 2,
+    "price": 380,
+    "available": true,
+    "rating": 8.4
+  },
+  {
+    "id": 4,
+    "title": "Джокер",
+    "director": "Тодд Филлипс",
+    "genre": "Драма",
+    "duration": 122,
+    "isPremiere": true,
+    "releaseDate": "2024-10-04",
+    "actors": [
+      "Хоакин Феникс",
+      "Зази Битц",
+      "Роберт Де Ниро"
+    ],
+    "cinemaId": 2,
+    "price": 450,
+    "available": true,
+    "rating": 8.2
+  },
+  {
+    "id": 5,
+    "title": "Интерстеллар",
+    "director": "Кристофер Нолан",
+    "genre": "Фантастика",
+    "duration": 169,
+    "isPremiere": false,
+    "releaseDate": "2014-11-07",
+    "actors": [
+      "Мэттью МакКонахи",
+      "Энн Хэтэуэй",
+      "Джессика Честейн"
+    ],
+    "cinemaId": 3,
+    "price": 420,
+    "available": false,
+    "rating": 8.6
+  },
+  {
+    "title": "Тест",
+    "director": "Режиссер",
+    "genre": "Комедия",
+    "duration": 90,
+    "cinemaId": 1,
+    "price": 300,
+    "id": 6
+  }
+]
